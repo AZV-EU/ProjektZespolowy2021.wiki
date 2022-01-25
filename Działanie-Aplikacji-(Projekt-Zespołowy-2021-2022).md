@@ -63,7 +63,7 @@ Przy każdym użytkowniku administrator może zobaczyć:
 * Email - email użytkownika.
 * Roles - rola użytkownika w systemie (admin/user).
 * Tasks - ilość zadań przypisanych użytkownikowi do wykonania.
-* Trzy kropki - po kliknięciu wyświetla opcje edycji i usunięcia użytkownika.
+* Trzy kropki - po kliknięciu wyświetla opcje usunięcia i [edycji użytkownika](https://github.com/Senzaa/ProjektZespolowy2021/wiki/Dzia%C5%82anie-Aplikacji-(Projekt-Zespo%C5%82owy-2021-2022)#edycja-u%C5%BCytkownika).
 
 ## Sekcja "Tasks"
 
