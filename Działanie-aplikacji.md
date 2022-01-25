@@ -6,7 +6,9 @@ Logowanie do aplikacji odbywa się poprzez wpisanie maila oraz hasła.
 
 Dane te przechowywane są w bazie danych i szyfrowane za pomocą SHA-256.
 
-## Z perspektywy pracownika
+Proces logowania jest ten sam dla każdego użytkownika, bez względu na ich rolę w systemie.
+
+## Z perspektywy pracownika (rola podstawowa "user")
 
 Pracownik może w każdym momencie przejść do okna zadań poprzez przycisk HOME w lewym górnym rogu strony.
 
@@ -37,11 +39,11 @@ W oknie szczegółów wyświetlane jest:
 * Created at - data utworzenia zadania przez ww. użytkownika.
 * Content - pełen opis zadania.
 
-## Z perspektywy administratora (pracodawcy/pracownika nadrzędnego)
+## Z perspektywy administratora (pracodawcy/pracownika nadrzędnego, rola "admin")
 
 Jeśli pracownik jest administratorem, może przejść do panelu administracji wciskając przycisk Admin panel w lewym górnym rogu strony.
 
-## Panel Administratora
+### Panel Administratora
 
 Po przejściu do panelu administratora użytkownik znajduje się w sekcji "Users".
 
