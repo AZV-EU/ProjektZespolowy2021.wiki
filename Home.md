@@ -1,4 +1,4 @@
-# Projekt Zespołowy 2021
+# Projekt Zespołowy (2021-2022)
 ## Aplikacja do Zarządzania Zadań Użytkowników
 
 Twórcy: _Bartosz Lauks (Backend, Database), Kamil Widera (Frontend), Arthur Zwolski-Valcourt (Documentation)_
