@@ -20,7 +20,7 @@ Zadania są pobierane z baz danych przy każdym odświeżeniu strony.
 Przy każdym zadaniu wyświetlane jest:
 
 * Name - nazwa/tytuł zadania.
-* Due date - na kiedy zadanie miało być ukończone.
+* Due date - termin ukończenia zadania.
   * W przypadku nieukończenia zadania w terminie, data zostaje wyświetlona na czerwono.
 * Actions - akcje jakie użytkownik może podjąć z tym zadaniem.
   * W przypadku pracownika jest to przejście do szczegółów zadania.
@@ -32,8 +32,7 @@ Po wciśnięciu "Here" w akcji zadania, pracownik przechodzi do okna Task Detail
 W oknie szczegółów wyświetlane jest:
 
 * Name - nazwa/tytuł zadania.
-* Due date - na kiedy zadanie miało być ukończone.
-  * W przypadku nieukończenia zadania w terminie, data zostaje wyświetlona na czerwono.
+* Due date - termin ukończenia zadania.
 * Created by - mail użytkownika, który utworzył to zadanie dla pracownika.
 * Created at - data utworzenia zadania przez ww. użytkownika.
 * Content - pełen opis zadania.
@@ -42,5 +41,47 @@ W oknie szczegółów wyświetlane jest:
 
 Jeśli pracownik jest administratorem, może przejść do panelu administracji wciskając przycisk Admin panel w lewym górnym rogu strony.
 
-### Panel Administratora
+## Panel Administratora
 
+Po przejściu do panelu administratora użytkownik znajduje się w sekcji "Users".
+
+Po lewej stronie panelu znajdziemy przejście do trzech sekcji:
+
+* Website - przechodzi do strony z perspektywy Pracownika
+* Users - przechodzi do sekcji zarządzania użytkownikami
+* Tasks - przechodzi do sekcji zarządzania zadaniami dla użytkowników
+
+#### Sekcja "Users" (użytkownicy)
+
+W sekcji Users (użytkowników) administrator może wyświetlić wszystkich użytkowników w systemie oraz nadać im zadania do wykonania.
+
+Przy każdym użytkowniku administrator może zobaczyć:
+
+* ID - identyfikator użytkownika w bazie systemu
+* Email - email użytkownika
+* Roles - rola użytkownika w systemie (admin/user)
+* Tasks - ilość zadań przypisanych użytkownikowi do wykonania
+* "Three Dots Menu" - menu po samej prawej stronie wpisu użytkownika w liście (trzy kropki).
+  * Kliknięcie na menu "trzy kropki" przechodzi do edycji zadań użytkownika.
+
+##### Edycja zadań użytkownika
+
+-- TODO --
+
+#### Sekcja "Tasks"
+
+W sekcji Tasks (zadania) administrator może wyświetlić lub edytować zadania.
+
+Aby edytować zadanie, administrator musi kliknąć na menu "trzy kropki" po prawej stronie wpisu zadania w liście.
+
+Podczas wyświetlania zadań, administrator może zobazyć:
+
+* ID - identyfikator zadania w bazie systemu.
+* Name - nazwa/tytuł zadania.
+* Content - opis szczegółowy zadania.
+* User - email użytkownika przypisanego do zadania.
+* Due Date - termin ukończenia zadania.
+* Created At - data utworzenia zadania.
+* Updated At - data ostatniej zmiany zadania.
+* Created By - email użytkownika, który utworzył to zadanie.
+* Updated By - email ostatniego użytkownika, który wykonał zmiany.
