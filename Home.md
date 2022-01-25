@@ -27,3 +27,7 @@ Twórcy: _Bartosz Lauks (Backend, Database), Kamil Widera (Frontend), Arthur Zwo
 
 * MySQL (https://www.mysql.com/)
   * System zarządzania relacyjnymi bazami danych
+
+### Środowisko
+
+Projekt został opracowany na systemie Linux.
