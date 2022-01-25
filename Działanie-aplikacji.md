@@ -10,7 +10,7 @@ Proces logowania jest ten sam dla każdego użytkownika, bez względu na ich rol
 
 ***
 
-## Z perspektywy pracownika (rola podstawowa "user")
+## Z perspektywy pracownika (rola "User")
 
 Pracownik może w każdym momencie przejść do okna zadań poprzez przycisk HOME w lewym górnym rogu strony.
 
@@ -43,11 +43,9 @@ W oknie szczegółów wyświetlane jest:
 
 ***
 
-## Z perspektywy administratora (pracodawcy/pracownika nadrzędnego, rola "admin")
+## Panel administratora (rola "Admin")
 
 Jeśli pracownik jest administratorem, może przejść do panelu administracji wciskając przycisk Admin panel w lewym górnym rogu strony.
-
-### Panel Administratora
 
 Po przejściu do panelu administratora użytkownik znajduje się w sekcji "Users".
 
@@ -57,7 +55,7 @@ Po lewej stronie panelu znajdziemy przejście do trzech sekcji:
 * Users - przechodzi do sekcji zarządzania użytkownikami
 * Tasks - przechodzi do sekcji zarządzania zadaniami dla użytkowników
 
-#### Sekcja "Users" (użytkownicy)
+### Sekcja "Users" (użytkownicy)
 
 W sekcji Users (użytkowników) administrator może wyświetlić wszystkich użytkowników w systemie oraz nadać im zadania do wykonania.
 
@@ -69,7 +67,7 @@ Przy każdym użytkowniku administrator może zobaczyć:
 * Tasks - ilość zadań przypisanych użytkownikowi do wykonania.
 * Trzy kropki - po kliknięciu wyświetla opcje edycji i usunięcia użytkownika.
 
-#### Sekcja "Tasks"
+### Sekcja "Tasks"
 
 W sekcji Tasks (zadania) administrator może wyświetlić lub edytować zadania.
 
@@ -90,7 +88,7 @@ Podczas wyświetlania zadań, administrator może zobazyć:
 
 W prawym górnym rogu znajduje się przycisk "Add Tasks", który otwiera formularz tworzenia nowego zadania.
 
-#### Edycja i tworzenie zadań użytkownika
+### Edycja i tworzenie zadań użytkownika
 
 Do tworzenia jak i edycji zadań administrator może utworzyć/zmienić:
 
