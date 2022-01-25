@@ -3,7 +3,6 @@
 
 Twórcy: _Bartosz Lauks (Backend, Database), Kamil Widera (Frontend), Arthur Zwolski-Valcourt (Documentation)_
 
-
 ### Wykorzystane technologie
 
 #### Backend + Frontend:
