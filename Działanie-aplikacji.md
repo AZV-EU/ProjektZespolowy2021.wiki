@@ -40,4 +40,7 @@ W oknie szczegółów wyświetlane jest:
 
 ## Z perspektywy administratora (pracodawcy/pracownika nadrzędnego)
 
-Jeśli pracownik jest administratorem, może przejść do panelu administracji wciskając przycisk Admin 
+Jeśli pracownik jest administratorem, może przejść do panelu administracji wciskając przycisk Admin panel w lewym górnym rogu strony.
+
+### Panel Administratora
+
