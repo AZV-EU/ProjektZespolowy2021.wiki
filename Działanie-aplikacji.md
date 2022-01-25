@@ -8,6 +8,8 @@ Dane te przechowywane są w bazie danych i szyfrowane za pomocą SHA-256.
 
 Proces logowania jest ten sam dla każdego użytkownika, bez względu na ich rolę w systemie.
 
+***
+
 ## Z perspektywy pracownika (rola podstawowa "user")
 
 Pracownik może w każdym momencie przejść do okna zadań poprzez przycisk HOME w lewym górnym rogu strony.
@@ -39,6 +41,8 @@ W oknie szczegółów wyświetlane jest:
 * Created at - data utworzenia zadania przez ww. użytkownika.
 * Content - pełen opis zadania.
 
+***
+
 ## Z perspektywy administratora (pracodawcy/pracownika nadrzędnego, rola "admin")
 
 Jeśli pracownik jest administratorem, może przejść do panelu administracji wciskając przycisk Admin panel w lewym górnym rogu strony.
@@ -60,21 +64,16 @@ W sekcji Users (użytkowników) administrator może wyświetlić wszystkich uży
 Przy każdym użytkowniku administrator może zobaczyć:
 
 * ID - identyfikator użytkownika w bazie systemu
-* Email - email użytkownika
-* Roles - rola użytkownika w systemie (admin/user)
-* Tasks - ilość zadań przypisanych użytkownikowi do wykonania
-* "Three Dots Menu" - menu po samej prawej stronie wpisu użytkownika w liście (trzy kropki).
-  * Kliknięcie na menu "trzy kropki" przechodzi do edycji zadań użytkownika.
-
-##### Edycja zadań użytkownika
-
--- TODO --
+* Email - email użytkownika.
+* Roles - rola użytkownika w systemie (admin/user).
+* Tasks - ilość zadań przypisanych użytkownikowi do wykonania.
+* Trzy kropki - po kliknięciu wyświetla opcje edycji i usunięcia użytkownika.
 
 #### Sekcja "Tasks"
 
 W sekcji Tasks (zadania) administrator może wyświetlić lub edytować zadania.
 
-Aby edytować zadanie, administrator musi kliknąć na menu "trzy kropki" po prawej stronie wpisu zadania w liście.
+Aby edytować zadanie, administrator musi kliknąć na menu "trzech kropki" po prawej stronie wpisu zadania w liście.
 
 Podczas wyświetlania zadań, administrator może zobazyć:
 
@@ -87,3 +86,19 @@ Podczas wyświetlania zadań, administrator może zobazyć:
 * Updated At - data ostatniej zmiany zadania.
 * Created By - email użytkownika, który utworzył to zadanie.
 * Updated By - email ostatniego użytkownika, który wykonał zmiany.
+* Trzy kropki - przechodzi do formularza edycji zadania.
+
+W prawym górnym rogu znajduje się przycisk "Add Tasks", który otwiera formularz tworzenia nowego zadania.
+
+#### Edycja i tworzenie zadań użytkownika
+
+Do tworzenia jak i edycji zadań administrator może utworzyć/zmienić:
+
+* Name - nazwę zadania.
+* Content - rozszerzony opis zadania.
+* User - użytkownik przypisany do zadania.
+* Due Date - termin ukończenia zadania.
+
+Przycisk "Save and continue editing" w prawym górnym rogu powoduje zapis bez wychodzenia z formularza.
+
+Przycisk "Save changes" powoduje zapis i powrót do listy zadań.
