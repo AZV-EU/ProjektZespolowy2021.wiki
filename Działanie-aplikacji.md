@@ -100,3 +100,10 @@ Do tworzenia jak i edycji zadań administrator może utworzyć/zmienić:
 Przycisk "Save and continue editing" w prawym górnym rogu powoduje zapis bez wychodzenia z formularza.
 
 Przycisk "Save changes" powoduje zapis i powrót do listy zadań.
+
+### Edycja użytkownika
+
+Administrator może edytować:
+
+* Email - email użytkownika.
+* Roles - role użytkownika (Admin/User)
