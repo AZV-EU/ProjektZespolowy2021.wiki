@@ -82,9 +82,9 @@ Podczas wyświetlania zadań, administrator może zobazyć:
 * Updated At - data ostatniej zmiany zadania.
 * Created By - email użytkownika, który utworzył to zadanie.
 * Updated By - email ostatniego użytkownika, który wykonał zmiany.
-* Trzy kropki - przechodzi do formularza edycji zadania.
+* Trzy kropki - przechodzi do [formularza edycji zadania](https://github.com/Senzaa/ProjektZespolowy2021/wiki/Dzia%C5%82anie-Aplikacji-(Projekt-Zespo%C5%82owy-2021-2022)#edycja-i-tworzenie-zada%C5%84-u%C5%BCytkownika).
 
-W prawym górnym rogu znajduje się przycisk "Add Tasks", który otwiera formularz tworzenia nowego zadania.
+W prawym górnym rogu znajduje się przycisk "Add Tasks", który otwiera [formularz tworzenia nowego zadania](https://github.com/Senzaa/ProjektZespolowy2021/wiki/Dzia%C5%82anie-Aplikacji-(Projekt-Zespo%C5%82owy-2021-2022)#edycja-i-tworzenie-zada%C5%84-u%C5%BCytkownika).
 
 ## Edycja i tworzenie zadań użytkownika
 
